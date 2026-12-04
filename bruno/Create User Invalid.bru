@@ -1,0 +1,15 @@
+meta {
+  name: Create User Invalid
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/users
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nama": "", "email": ""}
+}

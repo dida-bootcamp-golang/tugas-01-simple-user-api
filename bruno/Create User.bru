@@ -1,0 +1,15 @@
+meta {
+  name: Create User
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/users
+  body: json
+  auth: none
+}
+
+body:json {
+  {"nama": "Rudi", "alamat": "Bogor", "email": "rudi@mail.com", "telepon": "081300001111", "gender": "L"}
+}
